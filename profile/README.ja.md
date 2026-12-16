@@ -29,10 +29,10 @@
 | リポジトリ | 役割 | 主な成果物 | リリース |
 | :--- | :--- | :--- | :---: |
 | [**`Leg-RISC-Open-Source-Project-ISA`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA/blob/main/README.ja.md) | **命令セット仕様・ツールチェーン** | `Leg v7` 仕様書（`Max`/`RT`/`Embedded`）、2026–2036 ロードマップ、検証済み特許満了表（47件・MD/CSV/JSON）、依存ゼロのアセンブラ＆監査 CLI | **`Leg2026-6`** |
-| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.ja.md) | **ネイティブ・クリーンルーム IP コア** | ベンダ非依存 SystemVerilog-2012 プロセッサコア（`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`）、QEMU ロックステップ検証環境、FreeRTOS / Linux 実機検証環境 | **`Leg2026-5`** |
+| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.ja.md) | **ネイティブ・クリーンルーム IP コア** | ベンダ非依存 SystemVerilog-2012 プロセッサコア（`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`）、QEMU ロックステップ検証環境、FreeRTOS / Linux 実機検証環境 | **`Leg2026-6`** |
 
 | IP コア | プロファイル | クリーンルーム・マイクロアーキテクチャ | 理論ピーク IPC | 実測カーネル IPC | FPGA 実機・OS 検証状況 |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **`Radix-Embedded3`** | `Legv7Embedded` | 3段ハーバード 0ウェイトパイプライン + `IT` 条件実行 + `LegVIC` 優先度割り込み制御 | `1.000` | **`0.879 IPC`** | **公開済み (`Leg2026-3`)**：Mizar Z7 実機 未改変 **FreeRTOS V11.1.0** 連続 **888.69万サイクル** 14/14 PASS + 技術マニュアル |
-| **`Radix-RT4`** | `Legv7RT` | 2命令インオーダ・スーパスカラ + `ITCM`/`DTCM` + 8領域 `PMSAv7` MPU + バンク化 `FIQ` | `2.000` | **`1.602 IPC`** | Mizar Z7 (`xc7z020`) 実機 PASS；CoreMark・FIQ ジッタ検証中 |
+| **`Radix-RT4`** | `Legv7RT` | 2命令インオーダ・スーパスカラ + `ITCM`/`DTCM` + 8領域 `PMSAv7` MPU + バンク化 `FIQ` | `2.000` | **`1.602 IPC`** | Mizar Z7 実機 PASS (`0xA704CAFE`)；**全4関門 PASS**（CoreMark `3.92`/`3.74` CM/MHz · FreeRTOS `ARM_CRx` · 8領域 MPU · `FIQ` `1-10` cyc） |
 | **`Radix-Max9`** | `Legv7Max` | 2命令アウトオブオーダ（Tomasulo RAT + 8エントリ ROB + 4実行パイプ）+ `gshare` + 2段 `VMSAv7` ハードウェア PTW + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | Mizar Z7 (`xc7z020`) 実機 PASS (`0xA909CAFE`, `1.918 IPC`)；Zynq `S_AXI_HP0` DDR3 Linux VMM + `/init` + COW + 遅延 VFP PASS (`0x4C4E5839`) |
