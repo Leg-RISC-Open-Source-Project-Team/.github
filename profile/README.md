@@ -45,7 +45,7 @@ flowchart LR
 | 仓库 | 职责定位 | 核心交付物 | 当前版本 |
 | :--- | :--- | :--- | :---: |
 | [**`Leg-RISC-Open-Source-Project-ISA`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA) | **指令集架构与软件生态** | `Leg v7` 三大 Profile 规范、2026–2036 十年路线图、47 项核实专利期满库（MD/CSV/JSON）、零依赖汇编/反汇编与专利门控审计 CLI（中/英/日文档） | **`Leg2026-6`** |
-| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | **原生净室处理器 IP 核与 SoC** | 厂商中立 SystemVerilog-2012 处理器核（`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`）、QEMU 逐指令锁步套件、FreeRTOS / Linux 实板验证平台（中/英/日文档） | **`Leg2026-4`** |
+| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | **原生净室处理器 IP 核与 SoC** | 厂商中立 SystemVerilog-2012 处理器核（`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`）、QEMU 逐指令锁步套件、FreeRTOS / Linux 实板验证平台（中/英/日文档） | **`Leg2026-5`** |
 
 ---
 
@@ -55,7 +55,7 @@ flowchart LR
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **`Radix-Embedded3`** | `Legv7Embedded` | 3 级哈佛零等待管线 + `IT` 谓词 + `LegVIC` 优先级中断控制器 | `1.000` | **`0.879 IPC`** | **已开源发布 (`Leg2026-3`)**：Mizar Z7 实板未修改版 **FreeRTOS V11.1.0** 连续 **888.69 万拍** 14/14 零故障通过 + 完整技术参考手册 |
 | **`Radix-RT4`** | `Legv7RT` | 顺序双发射超标量 + `ITCM`/`DTCM` + 8 区 `PMSAv7` MPU + 独立 `FIQ` 寄存器组 | `2.000` | **`1.602 IPC`** | Mizar Z7 (`xc7z020`) 实板通过；CoreMark 与 FIQ 抖动验收推进中 |
-| **`Radix-Max9`** | `Legv7Max` | 乱序双发射（Tomasulo RAT + 8 项双退休 ROB + 4 执行管道）+ `gshare` + 二级硬件 PTW `VMSAv7` MMU + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | 4KB 页表与 VFPv3 仿真通过；单核 FPGA 裁剪与 Zynq DDR3 Linux 引导子系统验证中 |
+| **`Radix-Max9`** | `Legv7Max` | 乱序双发射（Tomasulo RAT + 8 项双退休 ROB + 4 执行管道）+ `gshare` + 二级硬件 PTW `VMSAv7` MMU + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | Mizar Z7 (`xc7z020`) 实板 JTAG 通过 (`0xA909CAFE`, `1.918 IPC`)；Zynq `S_AXI_HP0` DDR3 Linux VMM + `/init` + COW + 惰性 VFP 通过 (`0x4C4E5839`) |
 
 ---
 
@@ -86,13 +86,13 @@ flowchart LR
 | Repository | Scope | Key Deliverables | Release |
 | :--- | :--- | :--- | :---: |
 | [**`Leg-RISC-Open-Source-Project-ISA`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA/blob/main/README.en.md) | **ISA Spec & Toolchain** | `Leg v7` specs (`Max`/`RT`/`Embedded`), 2026–2036 Patent Roadmap, 47-patent audit DB (MD/CSV/JSON), zero-dependency assembler & patent-gate CLI | **`Leg2026-6`** |
-| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.en.md) | **Native Clean-Room IP Cores** | Vendor-neutral SystemVerilog-2012 processor cores (`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`), QEMU lockstep harness, FreeRTOS & Linux FPGA platforms | **`Leg2026-4`** |
+| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.en.md) | **Native Clean-Room IP Cores** | Vendor-neutral SystemVerilog-2012 processor cores (`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`), QEMU lockstep harness, FreeRTOS & Linux FPGA platforms | **`Leg2026-5`** |
 
 | IP Core | Profile | Native Clean-Room Microarchitecture | Peak IPC | Measured Kernel IPC | Silicon & OS Status |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **`Radix-Embedded3`** | `Legv7Embedded` | 3-stage Harvard 0-wait pipeline + `IT` block + `LegVIC` priority controller | `1.000` | **`0.879 IPC`** | **Released (`Leg2026-3`)**: Mizar Z7 silicon **8.89M cycles** unmodified **FreeRTOS V11.1.0** 14/14 PASS + Full TRM |
 | **`Radix-RT4`** | `Legv7RT` | 2-wide in-order superscalar + 0-wait `ITCM`/`DTCM` + 8-region `PMSAv7` MPU + banked `FIQ` | `2.000` | **`1.602 IPC`** | Mizar Z7 (`xc7z020`) silicon PASS; CoreMark & FIQ WCET acceptance running |
-| **`Radix-Max9`** | `Legv7Max` | 2-wide out-of-order (Tomasulo RAT + 8-entry dual-retire ROB + 4 pipes) + `gshare` + 2-level `VMSAv7` PTW + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | 4KB MMU & VFPv3 simulation PASS; FPGA fit & Zynq DDR3 Linux boot subsystem verifying |
+| **`Radix-Max9`** | `Legv7Max` | 2-wide out-of-order (Tomasulo RAT + 8-entry dual-retire ROB + 4 pipes) + `gshare` + 2-level `VMSAv7` PTW + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | Mizar Z7 (`xc7z020`) silicon PASS (`0xA909CAFE`, `1.918 IPC`); Zynq `S_AXI_HP0` 64MB DDR3 Linux VMM + `/init` + COW + Lazy VFP PASS (`0x4C4E5839`) |
 
 
 </details>
@@ -115,13 +115,13 @@ flowchart LR
 | リポジトリ | 役割 | 主な成果物 | リリース |
 | :--- | :--- | :--- | :---: |
 | [**`Leg-RISC-Open-Source-Project-ISA`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA/blob/main/README.ja.md) | **命令セット仕様・ツールチェーン** | `Leg v7` 仕様書（`Max`/`RT`/`Embedded`）、2026–2036 ロードマップ、検証済み特許満了表（47件・MD/CSV/JSON）、依存ゼロのアセンブラ＆監査 CLI | **`Leg2026-6`** |
-| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.ja.md) | **ネイティブ・クリーンルーム IP コア** | ベンダ非依存 SystemVerilog-2012 プロセッサコア（`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`）、QEMU ロックステップ検証環境、FreeRTOS / Linux 実機検証環境 | **`Leg2026-4`** |
+| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.ja.md) | **ネイティブ・クリーンルーム IP コア** | ベンダ非依存 SystemVerilog-2012 プロセッサコア（`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`）、QEMU ロックステップ検証環境、FreeRTOS / Linux 実機検証環境 | **`Leg2026-5`** |
 
 | IP コア | プロファイル | クリーンルーム・マイクロアーキテクチャ | 理論ピーク IPC | 実測カーネル IPC | FPGA 実機・OS 検証状況 |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **`Radix-Embedded3`** | `Legv7Embedded` | 3段ハーバード 0ウェイトパイプライン + `IT` 条件実行 + `LegVIC` 優先度割り込み制御 | `1.000` | **`0.879 IPC`** | **公開済み (`Leg2026-3`)**：Mizar Z7 実機 未改変 **FreeRTOS V11.1.0** 連続 **888.69万サイクル** 14/14 PASS + 技術マニュアル |
 | **`Radix-RT4`** | `Legv7RT` | 2命令インオーダ・スーパスカラ + `ITCM`/`DTCM` + 8領域 `PMSAv7` MPU + バンク化 `FIQ` | `2.000` | **`1.602 IPC`** | Mizar Z7 (`xc7z020`) 実機 PASS；CoreMark・FIQ ジッタ検証中 |
-| **`Radix-Max9`** | `Legv7Max` | 2命令アウトオブオーダ（Tomasulo RAT + 8エントリ ROB + 4実行パイプ）+ `gshare` + 2段 `VMSAv7` ハードウェア PTW + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | 4KB MMU / VFPv3 シミュレーション PASS；FPGA 実装＆Zynq DDR3 Linux 起動検証中 |
+| **`Radix-Max9`** | `Legv7Max` | 2命令アウトオブオーダ（Tomasulo RAT + 8エントリ ROB + 4実行パイプ）+ `gshare` + 2段 `VMSAv7` ハードウェア PTW + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | Mizar Z7 (`xc7z020`) 実機 PASS (`0xA909CAFE`, `1.918 IPC`)；Zynq `S_AXI_HP0` DDR3 Linux VMM + `/init` + COW + 遅延 VFP PASS (`0x4C4E5839`) |
 
 
 </details>

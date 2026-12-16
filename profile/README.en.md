@@ -29,10 +29,10 @@
 | Repository | Scope | Key Deliverables | Release |
 | :--- | :--- | :--- | :---: |
 | [**`Leg-RISC-Open-Source-Project-ISA`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA/blob/main/README.en.md) | **ISA Spec & Toolchain** | `Leg v7` specs (`Max`/`RT`/`Embedded`), 2026–2036 Patent Roadmap, 47-patent audit DB (MD/CSV/JSON), zero-dependency assembler & patent-gate CLI | **`Leg2026-6`** |
-| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.en.md) | **Native Clean-Room IP Cores** | Vendor-neutral SystemVerilog-2012 processor cores (`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`), QEMU lockstep harness, FreeRTOS & Linux FPGA platforms | **`Leg2026-4`** |
+| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.en.md) | **Native Clean-Room IP Cores** | Vendor-neutral SystemVerilog-2012 processor cores (`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`), QEMU lockstep harness, FreeRTOS & Linux FPGA platforms | **`Leg2026-5`** |
 
 | IP Core | Profile | Native Clean-Room Microarchitecture | Peak IPC | Measured Kernel IPC | Silicon & OS Status |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **`Radix-Embedded3`** | `Legv7Embedded` | 3-stage Harvard 0-wait pipeline + `IT` block + `LegVIC` priority controller | `1.000` | **`0.879 IPC`** | **Released (`Leg2026-3`)**: Mizar Z7 silicon **8.89M cycles** unmodified **FreeRTOS V11.1.0** 14/14 PASS + Full TRM |
 | **`Radix-RT4`** | `Legv7RT` | 2-wide in-order superscalar + 0-wait `ITCM`/`DTCM` + 8-region `PMSAv7` MPU + banked `FIQ` | `2.000` | **`1.602 IPC`** | Mizar Z7 (`xc7z020`) silicon PASS; CoreMark & FIQ WCET acceptance running |
-| **`Radix-Max9`** | `Legv7Max` | 2-wide out-of-order (Tomasulo RAT + 8-entry dual-retire ROB + 4 pipes) + `gshare` + 2-level `VMSAv7` PTW + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | 4KB MMU & VFPv3 simulation PASS; FPGA fit & Zynq DDR3 Linux boot subsystem verifying |
+| **`Radix-Max9`** | `Legv7Max` | 2-wide out-of-order (Tomasulo RAT + 8-entry dual-retire ROB + 4 pipes) + `gshare` + 2-level `VMSAv7` PTW + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | Mizar Z7 (`xc7z020`) silicon PASS (`0xA909CAFE`, `1.918 IPC`); Zynq `S_AXI_HP0` 64MB DDR3 Linux VMM + `/init` + COW + Lazy VFP PASS (`0x4C4E5839`) |
