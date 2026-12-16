@@ -34,5 +34,5 @@
 | IP コア | プロファイル | クリーンルーム・マイクロアーキテクチャ | 理論ピーク IPC | 実測カーネル IPC | FPGA 実機・OS 検証状況 |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **`Radix-Embedded3`** | `Legv7Embedded` | 3段ハーバード 0ウェイトパイプライン + `IT` 条件実行 + `LegVIC` 優先度割り込み制御 | `1.000` | **`0.879 IPC`** | **公開済み (`Leg2026-3`)**：Mizar Z7 実機 未改変 **FreeRTOS V11.1.0** 連続 **888.69万サイクル** 14/14 PASS + 技術マニュアル |
-| **`Radix-RT4`** | `Legv7RT` | 2命令インオーダ・スーパスカラ + `ITCM`/`DTCM` + 8領域 `PMSAv7` MPU + バンク化 `FIQ` | `2.000` | **`1.602 IPC`** | Mizar Z7 実機 PASS (`0xA704CAFE`)；**全4関門 PASS**（CoreMark `3.92`/`3.74` CM/MHz · FreeRTOS `ARM_CRx` · 8領域 MPU · `FIQ` `1-10` cyc） |
-| **`Radix-Max9`** | `Legv7Max` | 2命令アウトオブオーダ（Tomasulo RAT + 8エントリ ROB + 4実行パイプ）+ `gshare` + 2段 `VMSAv7` ハードウェア PTW + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | Mizar Z7 (`xc7z020`) 実機 PASS (`0xA909CAFE`, `1.918 IPC`)；Zynq `S_AXI_HP0` DDR3 Linux VMM + `/init` + COW + 遅延 VFP PASS (`0x4C4E5839`) |
+| **`Radix-RT4`** | `Legv7RT` | 2命令インオーダ・スーパスカラ + `ITCM`/`DTCM` + 8領域 `PMSAv7` MPU + バンク化 `FIQ` | `2.000` | **`1.602 IPC`** | **公開済み (`Leg2026-7`)**：Mizar Z7 実機 PASS (`0xA704CAFE`)；**全4関門 PASS**（CoreMark `3.92`/`3.74` CM/MHz · FreeRTOS `ARM_CRx` · 8領域 MPU · `FIQ` `1-10` cyc） |
+| **`Radix-Max9`** | `Legv7Max` | 2命令アウトオブオーダ（Tomasulo RAT + 8エントリ ROB + 4実行パイプ）+ `gshare` + 2段 `VMSAv7` ハードウェア PTW + `VFPv3-D16` | `2.000` | **`1.918 IPC`** | **公開済み (`Leg2026-7`)**：Mizar Z7 実機 PASS (`0xA909CAFE`, `1.918 IPC`)；Zynq `S_AXI_HP0` DDR3 Linux VMM + `/init` + COW + 遅延 VFP PASS (`0x4C4E5839`) |
