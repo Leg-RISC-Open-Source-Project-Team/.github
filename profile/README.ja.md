@@ -14,5 +14,5 @@
 
 | リポジトリ | 役割 | 主な成果物 | リリース |
 | :--- | :--- | :--- | :---: |
-| [**`Leg-RISC-Open-Source-Project-ISA`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA/blob/main/README.ja.md) | **命令セット仕様・ツールチェーン** | `Leg v7` および下位互換 **`Leg v6`（`Legv6Embedded` / `Legv6SMP`）** 仕様、2026–2036 ロードマップ、特許満了 DB（47件）、アセンブラ＆監査 CLI | **`Leg2026-8`** |
-| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.ja.md) | **クリーンルーム IP コア＆相互接続** | **`LegFabric-MC`**（2〜8コア相互接続）、**`Radix-Embedded0`** (M0)、**`Radix-Embedded0Plus`** (M0+ 2段＆デュアルコア)、**`Radix-Max0`**（1〜4コア一貫性 SMP）、**`Radix-Embedded3`**、**`Radix-RT4`**、**`Radix-Max9`** + 3言語 TRM | **`Leg2026-9`** |
+| [**`Leg-RISC-Open-Source-Project-ISA`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA/blob/main/README.ja.md) | **命令セット仕様・ツールチェーン** | `Leg v7` および下位互換 **`Leg v6`（`Legv6Embedded` / `Legv6SMP`）** 仕様、2026–2036 ロードマップ、特許満了 DB（47件）、アセンブラ＆監査 CLI | **`Leg2026-10`** |
+| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/blob/main/README.ja.md) | **クリーンルーム IP コア＆相互接続** | **`LegFabric-MC`**（2〜8コア相互接続）、**`Radix-Embedded0`** (M0)、**`Radix-Embedded0Plus`** (M0+ 2段＆デュアルコア)、**`Radix-Max0`**（1〜4コア一貫性 SMP）、**`Radix-Embedded3`**、**`Radix-RT4`**、**`Radix-Max9`** + 3言語 TRM | **`Leg2026-10`** |
