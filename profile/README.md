@@ -10,7 +10,7 @@
 **简体中文** · [**English**](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/profile/README.en.md) · [**日本語**](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/profile/README.ja.md)
 
 [![ISA Repo](https://img.shields.io/badge/ISA_&_Toolchain-Leg_v7_%2B_Leg_v6_(Leg2026--9)-16A34A)](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA)
-[![IP Cores Repo](https://img.shields.io/badge/Hardware_IPs-7_Released_Cores_%26_Interconnect_(Leg2026--10)-2563EB)](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP)
+[![IP Cores Repo](https://img.shields.io/badge/Hardware_IPs-9_Released_IP_Blocks_(Leg2026--11)-2563EB)](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP)
 [![Patent Baseline](https://img.shields.io/badge/Patent_Epoch-2026--12-D97706)](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA/blob/main/docs/CORE_PATENT_EXPIRATION_TABLE.md)
 [![License](https://img.shields.io/badge/License-Apache--2.0_%2F_CC--BY--4.0-7C3AED)](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA/blob/main/LICENSE)
 
@@ -22,12 +22,12 @@
 
 | 仓库 | 职责定位 | 核心交付物 | 当前版本 |
 | :--- | :--- | :--- | :---: |
-| [**`Leg-RISC-Open-Source-Project-ISA`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA) | **指令集架构与软件生态** | `Leg v7`（`Legv7Max` / `Legv7Realtime` / `Legv7Embedded`）与向下兼容 **`Leg v6`（`Legv6Embedded` / `Legv6SMP`）** 规范、2026–2036 十年路线图、47 项核实专利期满库、零依赖汇编与专利门控 CLI | **`Leg2026-10`** |
-| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | **原生净室处理器核与多核互联 IP** | **`LegFabric-MC`**（2–8 核共享一致性互联）+ **`Leg v7` 三核**（`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`）+ **`Leg v6` 三核**（`Radix-Embedded0` M0 / `Radix-Embedded0Plus` M0+ 单双核 / `Radix-Max0` 1–4 核缓存一致 SMP）及三语 TRM | **`Leg2026-10`** |
+| [**`Leg-RISC-Open-Source-Project-ISA`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA) | **指令集架构与软件生态** | `Leg v7`（`Legv7Max` / `Legv7Realtime` / `Legv7Embedded`）与向下兼容 **`Leg v6`（`Legv6Embedded` / `Legv6SMP`）** 规范、2026–2036 十年路线图、47 项核实专利期满库、零依赖汇编与专利门控 CLI | **`Leg2026-11`** |
+| [**`Leg-RISC-Open-Source-Project-IP`**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | **原生净室处理器核与多核互联 IP** | **`LegFabric-MC`**（2–8 核共享一致性互联）+ **`Leg v7` 三核**（`Radix-Embedded3` / `Radix-RT4` / `Radix-Max9`）+ **`Leg v6` 三核**（`Radix-Embedded0` M0 / `Radix-Embedded0Plus` M0+ 单双核 / `Radix-Max0` 1–4 核缓存一致 SMP）及三语 TRM | **`Leg2026-11`** |
 
 ---
 
-## 全系已开源硬件 IP 一览（7 大原生净室 IP 模块）
+## 全系已开源硬件 IP 一览（9 大原生净室 IP 模块）
 
 | IP 代号 | 架构配置 | 原生净室微架构特征 | 实测持续 / 集群吞吐 | 验证与交付状态 |
 | :--- | :---: | :--- | :---: | :--- |
