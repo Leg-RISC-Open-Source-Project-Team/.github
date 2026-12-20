@@ -23,7 +23,7 @@ Compile directly with standard `arm-none-eabi-gcc` — verified on Zynq-7020 and
 
 | Repository | Scope | Overview |
 | :--- | :--- | :--- |
-| [**Leg-RISC-Open-Source-Project-IP**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | IP Cores | Leg Radix processor cores, interconnects & core-level QEMU lockstep |
+| [**Leg-RISC-Open-Source-Project-IP**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | IP Cores | 10 CPU cores, 3 interconnects (incl. LegSLC) & QEMU lockstep (Max9 5.25 CM/MHz) |
 | [**Leg-RISC-Open-Source-Project-SoC**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-SoC) | SoC & Systems | 2–8 CPU big.LITTLE SMP, AMP SoCs, firmware & FPGA projects |
 | [**Leg-RISC-Open-Source-Project-ISA**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA) | ISA & Tools | Leg v6/v7 specifications, patent audit & zero-dependency assembler CLI |
 
