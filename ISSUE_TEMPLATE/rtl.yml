@@ -1,0 +1,24 @@
+name: RTL or simulation regression
+description: Report a reproducible mismatch, hang or performance change
+body:
+  - type: textarea
+    id: config
+    attributes:
+      label: Revision and configuration
+      description: Include repository commits, core, simulator, compiler and memory latency.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Give commands, seed, input image digest and the smallest reproducer available.
+    validations:
+      required: true
+  - type: textarea
+    id: diff
+    attributes:
+      label: Expected and observed results
+      description: Give the first failing PC and state difference, or baseline and candidate cycles with matching CRCs. Remove credentials and private paths.
+    validations:
+      required: true

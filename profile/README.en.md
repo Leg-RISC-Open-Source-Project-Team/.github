@@ -40,3 +40,5 @@ Compile directly with standard `arm-none-eabi-gcc` — verified on Zynq-7020 and
 ---
 
 People own architecture decisions, patent review and sign-off. AI assists with RTL, test vectors and documentation in three languages. Results rely on QEMU lockstep, Verilator / XSIM simulations, synthesis or board reports.
+
+[Compatibility](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/COMPATIBILITY.md) · [Contributing](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/CONTRIBUTING.md)

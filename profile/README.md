@@ -40,3 +40,5 @@
 ---
 
 架构取舍、专利核验和验收由人负责。AI 协助编写 RTL、测试向量和三语文档。验证结论以 QEMU 锁步、Verilator / XSIM 仿真、综合或实板报告为准。
+
+[Compatibility](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/COMPATIBILITY.md) · [Contributing](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/CONTRIBUTING.md)

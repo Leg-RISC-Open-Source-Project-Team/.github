@@ -40,3 +40,5 @@
 ---
 
 設計判断、特許確認、検証結果の承認は人が担当します。RTL、テストベクトル、3 言語の文書作成には AI を活用します。結果の根拠は QEMU ロックステップ、Verilator / XSIM、合成または実機の報告です。
+
+[Compatibility](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/COMPATIBILITY.md) · [Contributing](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/CONTRIBUTING.md)
