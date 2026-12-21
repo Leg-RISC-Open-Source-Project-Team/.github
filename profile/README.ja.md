@@ -25,7 +25,7 @@
 
 | リポジトリ | 役割 | 概要 |
 | :--- | :--- | :--- |
-| [**Leg-RISC-Open-Source-Project-IP**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | IP Cores | 10 CPU コア・3 相互接続（LegSLC 含む）・QEMU ロックステップ（Max9Ultra 1 回の推定値 5.26 CM/MHz） |
+| [**Leg-RISC-Open-Source-Project-IP**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | IP Cores | 10 CPU コア・3 相互接続（LegSLC 含む）・QEMU ロックステップ（Max9Ultra 推定 5.36 CM/MHz・FP64 nbody 1.024 IPC・CVA6 比較付） |
 | [**Leg-RISC-Open-Source-Project-SoC**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-SoC) | SoC・システム | 2–8 コア大小核 SMP、異種 AMP、ファームウェア、FPGA 実機工程 |
 | [**Leg-RISC-Open-Source-Project-ISA**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA) | ISA・ツール | Leg v6/v7 仕様、特許満了表、ゼロ依存アセンブラ CLI |
 

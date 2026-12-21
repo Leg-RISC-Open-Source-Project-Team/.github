@@ -25,7 +25,7 @@
 
 | 仓库 | 定位 | 说明 |
 | :--- | :--- | :--- |
-| [**Leg-RISC-Open-Source-Project-IP**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | IP Cores | 10 款处理器核、3 款互联（含 LegSLC）与 QEMU 锁步（Max9Ultra 单轮估算 5.26 CM/MHz） |
+| [**Leg-RISC-Open-Source-Project-IP**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | IP Cores | 10 款处理器核、3 款互联（含 LegSLC）与 QEMU 锁步（Max9Ultra 单轮估算 5.36 CM/MHz · FP64 nbody 1.024 IPC · 含 CVA6 同口径对照） |
 | [**Leg-RISC-Open-Source-Project-SoC**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-SoC) | SoC & 系统 | 2–8 核大小核 SMP、异构 AMP、固件与板级工程 |
 | [**Leg-RISC-Open-Source-Project-ISA**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA) | ISA & 工具 | Leg v6/v7 规范、专利到期表与零依赖汇编工具 |
 
