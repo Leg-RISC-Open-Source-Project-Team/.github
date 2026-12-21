@@ -5,7 +5,7 @@
 # Leg RISC Open Source Project
 
 Open-source SystemVerilog processor IP cores, SoCs, and ISA specs built from scratch, compatible with patent-expired ARMv6 / ARMv7.  
-Compile directly with standard `arm-none-eabi-gcc` — verified on Zynq-7020 and XSIM/QEMU across FreeRTOS, Linux, and 2–8 CPU big.LITTLE SMP.
+Compile directly with standard `arm-none-eabi-gcc` — verified on Zynq-7020 and XSIM/QEMU across FreeRTOS and 2–8 CPU ultra.NANO SMP.
 
 [简体中文](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/profile/README.md) · **English** · [日本語](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/profile/README.ja.md)
 
@@ -19,12 +19,14 @@ Compile directly with standard `arm-none-eabi-gcc` — verified on Zynq-7020 and
 
 ---
 
+> Linux-Ready VMM/MMU behavior tests (no full kernel boot)
+
 ## Repositories
 
 | Repository | Scope | Overview |
 | :--- | :--- | :--- |
-| [**Leg-RISC-Open-Source-Project-IP**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | IP Cores | 10 CPU cores, 3 interconnects (incl. LegSLC) & QEMU lockstep (Max9 5.25 CM/MHz) |
-| [**Leg-RISC-Open-Source-Project-SoC**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-SoC) | SoC & Systems | 2–8 CPU big.LITTLE SMP, AMP SoCs, firmware & FPGA projects |
+| [**Leg-RISC-Open-Source-Project-IP**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) | IP Cores | 10 CPU cores, 3 interconnects (incl. LegSLC) & QEMU lockstep (Max9Ultra estimated 5.26 CM/MHz, one iteration) |
+| [**Leg-RISC-Open-Source-Project-SoC**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-SoC) | SoC & Systems | 2–8 CPU ultra.NANO SMP, AMP SoCs, firmware & FPGA projects |
 | [**Leg-RISC-Open-Source-Project-ISA**](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA) | ISA & Tools | Leg v6/v7 specifications, patent audit & zero-dependency assembler CLI |
 
 ---
@@ -34,3 +36,7 @@ Compile directly with standard `arm-none-eabi-gcc` — verified on Zynq-7020 and
 - **Core RTL & manuals**: visit [IP repo](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP) and run `make sim` / `make lint` / `make lockstep`.
 - **Multi-core systems & FPGA boards**: visit [SoC repo](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-SoC) and run `python prepare.py`.
 - **Patent table & 10-year roadmap**: see [ISA repo](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-ISA).
+
+---
+
+People own architecture decisions, patent review and sign-off. AI assists with RTL, test vectors and documentation in three languages. Results rely on QEMU lockstep, Verilator / XSIM simulations, synthesis or board reports.
