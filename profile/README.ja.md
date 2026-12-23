@@ -7,7 +7,7 @@
 特許期限切れの ARMv6 / ARMv7 と互換性を持つ、ゼロから設計したオープンソース SystemVerilog IP Cores・SoC・ISA 仕様です。  
 標準 `arm-none-eabi-gcc` でビルドでき、Zynq-7020 実機および XSIM/QEMU で FreeRTOS・2–8 コア大小核 SMP を検証済みです。
 
-[简体中文](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/profile/README.md) · [English](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/profile/README.en.md) · **日本語**
+[English](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/profile/README.md) · [简体中文](https://github.com/Leg-RISC-Open-Source-Project-Team/.github/blob/main/profile/README.zh.md) · **日本語**
 
 [![IP CI](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/actions/workflows/ci.yml/badge.svg)](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-IP/actions/workflows/ci.yml)
 [![SoC CI](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-SoC/actions/workflows/ci.yml/badge.svg)](https://github.com/Leg-RISC-Open-Source-Project-Team/Leg-RISC-Open-Source-Project-SoC/actions/workflows/ci.yml)
